@@ -1,3 +1,6 @@
+*This project is in passive support, a dev cycle (~1 month) is done as per consumer request*
+*feel free to make a request, by creating an issue for a bug, feature request, or simply title it "Release Cycle Request"*
+
 <h1 align="center">
     <img src="https://github.com/WizzyGeek/WizzyGeek/raw/main/assets/uprate/uprate_logo_rev2.png">
 </h1>
